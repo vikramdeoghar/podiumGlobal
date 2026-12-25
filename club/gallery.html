@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="images/logo-icon.svg">
+  <title>Photo Gallery | PodiumGlobal Public Speaking Club</title>
+  <meta name="description" content="Photos from PodiumGlobal Public Speaking Club meetings, contests, workshops and celebrations.">
+  <link href="vendor/fonts/fonts.css" rel="stylesheet">
+  <link href="vendor/fontawesome/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo"><img class="logo-mark" src="images/logo-icon.svg" alt="" width="44" height="44"><span class="logo-text">Podium<span>Global</span></span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      <nav class="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="recommendations.html">Recommendations</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow">Photo Gallery</span>
+      <h1>Moments from our stage</h1>
+      <p>Photos and videos from our club.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="photo"><i class="fa-regular fa-image"></i> Photos</button>
+        <button class="filter-btn" data-filter="video"><i class="fa-solid fa-play"></i> Videos</button>
+      </div>
+
+      <!--
+        HOW TO ADD MORE
+        Photo: put the file in the "images" folder and copy a PHOTO block below.
+        Video: put the .mp4 file in the "images" folder and copy a VIDEO block below.
+      -->
+      <div class="gallery-grid">
+        <!-- PHOTO -->
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-01.jpg" alt="Speaker at the podium during the club meeting on 4 October 2026" loading="lazy">
+          <figcaption>Club Meeting, 4 Oct 2026<small>Photo</small></figcaption>
+        </figure>
+        <!-- VIDEO -->
+        <figure class="gallery-item" data-category="video" data-video="images/podium-video-wide.mp4">
+          <video src="images/podium-video-wide.mp4#t=0.5" muted playsinline preload="metadata" aria-label="PodiumGlobal club video"></video>
+          <span class="play-badge"><i class="fa-solid fa-play"></i></span>
+          <figcaption>PodiumGlobal in Action<small>Video</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-02.jpg" alt="Club members standing together for a group photo" loading="lazy">
+          <figcaption>Our Community<small>Photo</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-04.jpg" alt="Two members shaking hands beside the PodiumGlobal banner" loading="lazy">
+          <figcaption>Mentorship<small>Photo</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-07.jpg" alt="Member delivering a speech next to the PodiumGlobal banner" loading="lazy">
+          <figcaption>Speak Up<small>Photo</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-03.jpg" alt="Members relaxing together on a sofa after the meeting" loading="lazy">
+          <figcaption>Networking After the Meeting<small>Photo</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="video" data-video="images/podium-video-tall.mp4">
+          <video src="images/podium-video-tall.mp4#t=0.5" muted playsinline preload="metadata" aria-label="PodiumGlobal meeting highlights video"></video>
+          <span class="play-badge"><i class="fa-solid fa-play"></i></span>
+          <figcaption>Meeting Highlights<small>Video</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-05.jpg" alt="Members in a discussion around the meeting table" loading="lazy">
+          <figcaption>Round-Table Discussion<small>Photo</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-08.jpg" alt="Member addressing the club beside the PodiumGlobal banner" loading="lazy">
+          <figcaption>Speaking Session<small>Photo</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-06.jpg" alt="Members posing with the PodiumGlobal banner" loading="lazy">
+          <figcaption>Team PodiumGlobal<small>Photo</small></figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="photo">
+          <img src="images/meeting-09.jpg" alt="PodiumGlobal highlights collage: community, mentorship, speak up and networking" loading="lazy">
+          <figcaption>Club Highlights<small>Photo</small></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox (shows photos and plays videos) -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer">
+    <button class="lb-btn lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lb-btn lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="lightbox-inner">
+      <div class="lb-media"></div>
+      <div class="lightbox-caption"></div>
+    </div>
+    <button class="lb-btn lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <section class="cta">
+    <div class="container">
+      <h2>Want to be in the next photo?</h2>
+      <p>Join us at our next meeting and start your speaking journey.</p>
+      <a href="contact.html" class="btn btn-navy">Join the Club</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo"><img src="images/logo.svg" alt="PodiumGlobal" width="170" height="170"></a>
+        <p style="margin-top:14px">A public speaking club helping people speak with confidence and lead with purpose.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="recommendations.html">Recommendations</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Meetings</h4>
+        <ul>
+          <li>Saturdays, 5 PM – 7 PM</li>
+          <li>Dwarka &amp; Janakpuri, New Delhi</li>
+          <li>Also online on Zoom</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span class="year"></span> PodiumGlobal Public Speaking Club. All rights reserved.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
